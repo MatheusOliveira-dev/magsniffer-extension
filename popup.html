@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>MagSniffer</title>
+  <link rel="stylesheet" href="popup.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container card">
+    <h1 class="title">🧲 MagSniffer</h1>
+
+    <button id="scanBtn" class="primary-btn">
+      <span class="btn-icon">🔍</span>
+      <span class="btn-text">Farejar Links</span>
+    </button>
+
+    <div id="status" class="status hidden" aria-live="polite" aria-busy="true">
+      <div class="spinner"></div>
+      <span>Procurando links...</span>
+    </div>
+
+    <div id="resultArea" class="hidden fade-in" aria-live="polite">
+      <h2>Links encontrados</h2>
+      <ul id="magnetList" class="magnet-list" role="list"></ul>
+      <button id="copyAllBtn" class="secondary-btn" aria-label="Copiar todos os links">📋 Copiar Todos</button>
+    </div>
+
+    <p id="noLinks" class="hidden fade-in no-links" aria-live="polite">Nenhum magnet link encontrado.</p>
+
+    <div id="toast" class="toast hidden" role="alert" aria-live="assertive" aria-atomic="true">✅ Copiado!</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
